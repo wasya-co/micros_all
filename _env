@@ -1,13 +1,13 @@
 
 export PORT=3002
-export IMAP_USER = '<a@b.c>'
+export IMAP_USER='<a@b.c>'
 export IMAP_PASSWD = ''
 
 ## for cancan
 export EMAIL='victor@piousbox.com'
 
-WCO_API_KEY
-WCO_API_SECRET
+WCO_API_KEY=''
+WCO_API_SECRET=''
 
-AWS_SES_LAMBDA_SECRET
+AWS_SES_LAMBDA_SECRET=''
 

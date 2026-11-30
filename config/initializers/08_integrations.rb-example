@@ -5,3 +5,13 @@ AWS_SES_LAMBDA_SECRET = ''
 
 DEFAULT_BCC = 'victor@wasya.co'
 
+SCHWAB_DATA = {
+  key: '',
+  secret: '',
+  redirect_url: 'https://email.annesque.com/trading/api/oauth2-redirect.html',
+}
+SCHWAB_EXEC = {
+  key: '',
+  secret: '',
+  redirect_url: 'https://email.annesque.com/trading/api/schwab-exec-redirect.html',
+}
